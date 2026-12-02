@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Делаем годно — разработка ПО, CRM, интеграции и поддержка для бизнеса. dg-it.ru">
+  <title>Делаем годно — ИТ-услуги без воды</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Делаем годно — наверх">Делаем&nbsp;годно</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#approach">Подход</a>
+      <a href="#contact" class="nav-cta">Связаться</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div id="mobile-nav" class="mobile-nav" hidden>
+    <a href="#services">Услуги</a>
+    <a href="#approach">Подход</a>
+    <a href="#contact">Связаться</a>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-beam"></div>
+        <svg class="hero-mark" viewBox="0 0 640 640" role="img">
+          <defs>
+            <linearGradient id="markGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#243447"/>
+              <stop offset="100%" stop-color="#8eb0d4"/>
+            </linearGradient>
+          </defs>
+          <rect class="mark-frame" x="48" y="48" width="544" height="544" rx="8" fill="none" stroke="url(#markGrad)" stroke-width="2"/>
+          <path class="mark-check" d="M170 320 L280 430 L470 210" fill="none" stroke="url(#markGrad)" stroke-width="28" stroke-linecap="square" stroke-linejoin="miter"/>
+        </svg>
+      </div>
+      <div class="hero-copy">
+        <p class="brand-hero">Делаем годно</p>
+        <h1 id="hero-title">ИТ-услуги,<br>которые работают<br>в бою</h1>
+        <p class="hero-lead">Софт, CRM и интеграции без лишней мишуры — под задачу бизнеса.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Обсудить задачу</a>
+          <a class="btn btn-ghost" href="#services">Смотреть услуги</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services" aria-labelledby="services-title">
+      <div class="section-head">
+        <p class="eyebrow">Услуги</p>
+        <h2 id="services-title">Десять направлений.<br>Без размытого «и всё остальное».</h2>
+      </div>
+      <ol class="service-list">
+        <li class="service-item" style="--i:0">
+          <span class="service-num">01</span>
+          <h3>Разработка кастомного ПО под ключ</h3>
+          <p>Проектируем и собираем программное обеспечение под ваши процессы — от ТЗ до запуска.</p>
+        </li>
+        <li class="service-item" style="--i:1">
+          <span class="service-num">02</span>
+          <h3>Внедрение CRM для управления клиентами</h3>
+          <p>Подбираем и запускаем CRM так, чтобы продажи и сопровождение жили в одной системе.</p>
+        </li>
+        <li class="service-item" style="--i:2">
+          <span class="service-num">03</span>
+          <h3>Настройка и кастомизация CRM</h3>
+          <p>Подгоняем поля, воронки и автоматизации под реальную схему работы компании.</p>
+        </li>
+        <li class="service-item" style="--i:3">
+          <span class="service-num">04</span>
+          <h3>Обучение сотрудников работе с CRM</h3>
+          <p>Короткие практические сессии: команда начинает пользоваться системой с первого дня.</p>
+        </li>
+        <li class="service-item" style="--i:4">
+          <span class="service-num">05</span>
+          <h3>Модули для расширения CRM</h3>
+          <p>Дописываем недостающий функционал, когда коробки уже не хватает.</p>
+        </li>
+        <li class="service-item" style="--i:5">
+          <span class="service-num">06</span>
+          <h3>API для интеграции с внешними сервисами</h3>
+          <p>Строим стабильные интерфейсы обмена данными между вашими системами и сторонними сервисами.</p>
+        </li>
+        <li class="service-item" style="--i:6">
+          <span class="service-num">07</span>
+          <h3>Интеграции с маркетплейсами</h3>
+          <p>Связываем учёт, заказы и остатки с площадками — меньше ручной работы, меньше ошибок.</p>
+        </li>
+        <li class="service-item" style="--i:7">
+          <span class="service-num">08</span>
+          <h3>Техподдержка и обслуживание сайтов</h3>
+          <p>Мониторинг, обновления, правки и оперативные реакции, когда сайт «лёг» в неподходящий момент.</p>
+        </li>
+        <li class="service-item" style="--i:8">
+          <span class="service-num">09</span>
+          <h3>Консультации по ИТ для бизнеса</h3>
+          <p>Разбираем архитектуру, стек и риски — говорим по делу, без презентационного тумана.</p>
+        </li>
+        <li class="service-item" style="--i:9">
+          <span class="service-num">10</span>
+          <h3>Дизайн веб-сайтов</h3>
+          <p>Интерфейсы и визуал под задачу: понятно пользователю, узнаваемо бренду.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="approach" class="section approach" aria-labelledby="approach-title">
+      <div class="approach-panel">
+        <p class="eyebrow">Подход</p>
+        <h2 id="approach-title">Сначала смысл.<br>Потом код.</h2>
+        <p class="approach-text">Мы не продаём «цифровую трансформацию». Берём конкретную боль — продажи, учёт, интеграции — и закрываем её рабочим решением. Короткий цикл: разбор → прототип → прод.</p>
+        <ul class="approach-points">
+          <li><strong>Прямо</strong> — сроки и объём без раздувания</li>
+          <li><strong>Практично</strong> — результат виден в работе команды</li>
+          <li><strong>Держим</strong> — поддержка после запуска, а не «сдали и забыли»</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="section-head">
+        <p class="eyebrow">Контакты</p>
+        <h2 id="contact-title">Есть задача — напишите.</h2>
+        <p class="section-lead">Ответим и предложим следующий шаг — почта или телефон.</p>
+      </div>
+
+      <div class="contact-layout">
+        <form class="contact-form" id="contact-form" novalidate>
+          <label>
+            <span>Имя</span>
+            <input type="text" name="name" autocomplete="name" required placeholder="Как к вам обращаться">
+          </label>
+          <label>
+            <span>Контакт</span>
+            <input type="text" name="contact" required placeholder="Telegram / email / телефон">
+          </label>
+          <label>
+            <span>Задача</span>
+            <textarea name="message" rows="4" required placeholder="Коротко: что нужно сделать"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Отправить</button>
+          <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-aside">
+          <p class="aside-label">Контакты</p>
+          <a class="aside-link" href="mailto:notail74@gmail.com">notail74@gmail.com</a>
+          <a class="aside-link" href="tel:+79585001030">+7&nbsp;(958)&nbsp;500-10-30</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">Делаем годно</div>
+    <a class="footer-domain" href="https://dg-it.ru">dg-it.ru</a>
+    <p class="footer-copy">© <span id="year"></span> · ИТ-услуги для бизнеса</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
