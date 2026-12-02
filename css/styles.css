@@ -88,7 +88,7 @@ p {
   justify-content: space-between;
   gap: 1rem;
   padding: 1rem var(--space);
-  background: linear-gradient(180deg, rgba(10, 14, 20, 0.92), rgba(10, 14, 20, 0.55) 70%, transparent);
+  background: linear-gradient(180deg, rgba(11, 15, 12, 0.92), rgba(11, 15, 12, 0.55) 70%, transparent);
   backdrop-filter: blur(8px);
 }
 
@@ -560,6 +560,15 @@ p {
   color: var(--accent);
 }
 
+.footer-tg {
+  color: var(--mist);
+  font-weight: 600;
+}
+
+.footer-tg:hover {
+  color: var(--accent);
+}
+
 .footer-copy {
   color: var(--mute);
   font-size: 0.88rem;
@@ -638,11 +647,29 @@ p {
 
   .hero {
     align-items: center;
+    justify-items: center;
     padding-top: 7rem;
   }
 
   .hero-copy {
     max-width: 42rem;
+    width: min(100%, 42rem);
+    text-align: center;
+  }
+
+  .hero-lead {
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-mark {
+    right: -8%;
+    top: 8%;
+    width: min(48vw, 30rem);
+    opacity: 0.42;
   }
 
   .service-item {
@@ -670,7 +697,7 @@ p {
   }
 
   .site-footer {
-    grid-template-columns: auto auto 1fr;
+    grid-template-columns: auto auto auto 1fr;
     align-items: baseline;
     gap: 1.5rem;
   }
@@ -682,8 +709,9 @@ p {
 
 @media (min-width: 1100px) {
   .hero-mark {
-    right: 6%;
-    top: 18%;
-    width: min(42vw, 36rem);
+    right: -2%;
+    top: 10%;
+    width: min(40vw, 32rem);
+    opacity: 0.38;
   }
 }

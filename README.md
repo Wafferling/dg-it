@@ -14,6 +14,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 ## Контакты на сайте
 
 - Email: notail74@gmail.com
+- Telegram: [@Wafferling](https://t.me/Wafferling)
 - Телефон: +7 (958) 500-10-30
 
 ## Выкладка на Reg.ru (статика)
